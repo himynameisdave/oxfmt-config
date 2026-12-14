@@ -19,7 +19,7 @@
     },
   },
   "packages": {
-    "@himynameisdave/oxlint-config": ["@himynameisdave/oxlint-config@2.4.0", "", { "dependencies": { "eslint-plugin-bunisms": "0.11.0" }, "peerDependencies": { "oxlint": ">=1.96.0 <2", "oxlint-tsgolint": ">=7.0.2009" }, "optionalPeers": ["oxlint-tsgolint"] }, "sha512-31JOUK6yiFXg71WGcQhuv9Hx+xeeGl+7Xk0iLnjw0JYL246c1y7e1ubltmDUMfFpwQr8sdPQxyc7oSyFHqEtjA=="],
+    "@himynameisdave/oxlint-config": ["@himynameisdave/oxlint-config@2.5.0", "", { "dependencies": { "eslint-plugin-bunisms": "0.11.0" }, "peerDependencies": { "oxlint": ">=1.96.0 <2", "oxlint-tsgolint": ">=7.0.2009" }, "optionalPeers": ["oxlint-tsgolint"] }, "sha512-b8Rs9ZC/jU4jA21jvMkPHjMFgch2CVnRm57vZLzOK7hprtLW7Qk17SV2UNsp8aR48gtVi/I3hS+yNfmJ96nEmA=="],
 
     "@jridgewell/gen-mapping": ["@jridgewell/gen-mapping@0.3.13", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.5.0", "@jridgewell/trace-mapping": "^0.3.24" } }, "sha512-2kkt/7niJ6MgEPxF0bYdQ6etZaA+fQvDcLKckhy1yIQOzaoKjBBjSj63/aLVjYE3qhRt5dvM+uUyfCg6UKCBbA=="],
 
